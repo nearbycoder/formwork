@@ -4,4 +4,4 @@ This repository contains **only the built output** of the Formwork store and the
 
 The template source code is sold through the store and is not published here.
 
-_Built from source commit `f32c9dc`._
+_Built from source commit `da9db02`._
