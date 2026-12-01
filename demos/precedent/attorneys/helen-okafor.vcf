@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Okafor;Helen;;;
+FN:Helen Okafor
+ORG:Ashcombe & Vale LLP
+TITLE:Of Counsel
+EMAIL;TYPE=INTERNET,WORK:hokafor@ashcombevale.example
+URL:https://nearbycoder.github.io/formwork/demos/precedent/attorneys/helen-okafor/
+END:VCARD

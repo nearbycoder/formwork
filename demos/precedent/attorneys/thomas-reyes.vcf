@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Reyes;Thomas;;;
+FN:Thomas Reyes
+ORG:Ashcombe & Vale LLP
+TITLE:Senior Associate
+EMAIL;TYPE=INTERNET,WORK:treyes@ashcombevale.example
+URL:https://nearbycoder.github.io/formwork/demos/precedent/attorneys/thomas-reyes/
+END:VCARD

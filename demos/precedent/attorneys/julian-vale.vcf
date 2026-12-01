@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Vale;Julian;;;
+FN:Julian Vale
+ORG:Ashcombe & Vale LLP
+TITLE:Founding Partner
+EMAIL;TYPE=INTERNET,WORK:jvale@ashcombevale.example
+TEL;TYPE=WORK,VOICE:+1 (212) 555-0157
+URL:https://nearbycoder.github.io/formwork/demos/precedent/attorneys/julian-vale/
+END:VCARD

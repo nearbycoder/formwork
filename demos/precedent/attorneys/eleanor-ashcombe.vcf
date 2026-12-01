@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Ashcombe;Eleanor;;;
+FN:Eleanor Ashcombe
+ORG:Ashcombe & Vale LLP
+TITLE:Founding Partner
+EMAIL;TYPE=INTERNET,WORK:eashcombe@ashcombevale.example
+TEL;TYPE=WORK,VOICE:+1 (617) 555-0143
+URL:https://nearbycoder.github.io/formwork/demos/precedent/attorneys/eleanor-ashcombe/
+END:VCARD
