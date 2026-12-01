@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pip & Brine//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sourdough-saturday@nearbycoder.github.io
+DTSTAMP:20270306T124500Z
+DTSTART:20270306T124500Z
+DTEND:20270306T144500Z
+SUMMARY:Sourdough Saturday: a bread class with Kit
+DESCRIPTION:Two hours at the bakery bench before brunch opens — mixing\, 
+ shaping and scoring — and you take home a loaf and a jar of Gerald\, our
+  starter.\n\nhttps://nearbycoder.github.io/formwork/demos/mise/events/sour
+ dough-saturday/
+LOCATION:Pip & Brine\, 61 Cannery Street\, Larkport\, ME 04112
+URL:https://nearbycoder.github.io/formwork/demos/mise/events/sourdough-satu
+ rday/
+END:VEVENT
+END:VCALENDAR

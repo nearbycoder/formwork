@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pip & Brine//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:supper-club-winter-citrus@nearbycoder.github.io
+DTSTAMP:20270201T000000Z
+DTSTART:20270201T000000Z
+DTEND:20270201T030000Z
+SUMMARY:Supper Club No. 12: Winter Citrus
+DESCRIPTION:Five courses at one long table\, built around the blood oranges
+ \, kumquats and Meyer lemons that make January bearable.\n\nhttps://nearby
+ coder.github.io/formwork/demos/mise/events/supper-club-winter-citrus/
+LOCATION:Pip & Brine\, 61 Cannery Street\, Larkport\, ME 04112
+URL:https://nearbycoder.github.io/formwork/demos/mise/events/supper-club-wi
+ nter-citrus/
+END:VEVENT
+END:VCALENDAR

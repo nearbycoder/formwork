@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Ferrante;Lucía;;;CFP®\, CDFA®
+FN:Lucía Ferrante
+ORG:Calder Reeve Wealth Partners\, LLC
+TITLE:Senior Wealth Adviser\, Life Transitions
+EMAIL;TYPE=INTERNET,WORK:lferrante@calderreeve.example
+TEL;TYPE=WORK,VOICE:(312) 555-0155
+URL:https://nearbycoder.github.io/formwork/demos/compound/team/lucia-ferrante/
+END:VCARD

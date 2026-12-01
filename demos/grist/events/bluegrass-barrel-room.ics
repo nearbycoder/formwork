@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Millrace//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bluegrass-barrel-room@nearbycoder.github.io
+DTSTAMP:20261108T000000Z
+DTSTART:20261108T000000Z
+DTEND:20261108T030000Z
+SUMMARY:Barrel Room Sessions — The Pickering Ramblers — Millrace
+DESCRIPTION:An evening of close-up bluegrass among the casks\, with whiske
+ y cocktails from the still house. https://nearbycoder.github.io/formwork/d
+ emos/grist/events/bluegrass-barrel-room/
+LOCATION:The Barrel Room\, Millrace Brewing & Distilling Co.\, 4 Wheelhous
+ e Lane\, Alder Ford\, VT 05099
+URL:https://nearbycoder.github.io/formwork/demos/grist/events/bluegrass-ba
+ rrel-room/
+END:VEVENT
+END:VCALENDAR

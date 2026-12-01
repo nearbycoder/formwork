@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Millrace//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cider-pressing-day@nearbycoder.github.io
+DTSTAMP:20261017T150000Z
+DTSTART:20261017T150000Z
+DTEND:20261017T200000Z
+SUMMARY:Cider Pressing Day — Millrace
+DESCRIPTION:Bring a bushel of your own apples — or help us press ours — at
+  the mill's annual community pressing. https://nearbycoder.github.io/formw
+ ork/demos/grist/events/cider-pressing-day/
+LOCATION:The Orchard\, Millrace Brewing & Distilling Co.\, 4 Wheelhouse La
+ ne\, Alder Ford\, VT 05099
+URL:https://nearbycoder.github.io/formwork/demos/grist/events/cider-pressi
+ ng-day/
+END:VEVENT
+END:VCALENDAR

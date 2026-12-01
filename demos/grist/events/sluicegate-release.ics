@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Millrace//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sluicegate-release@nearbycoder.github.io
+DTSTAMP:20270320T160000Z
+DTSTART:20270320T160000Z
+DTEND:20270320T220000Z
+SUMMARY:Sluicegate Saison Release — Millrace
+DESCRIPTION:The river's up and the saison's back — bottles\, a farmers' ma
+ rket on the lawn and live music all afternoon. https://nearbycoder.github.
+ io/formwork/demos/grist/events/sluicegate-release/
+LOCATION:The Taproom & Lawn\, Millrace Brewing & Distilling Co.\, 4 Wheelh
+ ouse Lane\, Alder Ford\, VT 05099
+URL:https://nearbycoder.github.io/formwork/demos/grist/events/sluicegate-r
+ elease/
+END:VEVENT
+END:VCALENDAR

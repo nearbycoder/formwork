@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pip & Brine//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:into-the-woods@nearbycoder.github.io
+DTSTAMP:20261109T000000Z
+DTSTART:20261109T000000Z
+DTEND:20261109T030000Z
+SUMMARY:Supper Club No. 11: Into the Woods
+DESCRIPTION:Wild mushrooms\, smoke and a lot of brown butter for the first 
+ cold night of the year.\n\nhttps://nearbycoder.github.io/formwork/demos/mi
+ se/events/into-the-woods/
+LOCATION:Pip & Brine\, 61 Cannery Street\, Larkport\, ME 04112
+URL:https://nearbycoder.github.io/formwork/demos/mise/events/into-the-woods
+ /
+END:VEVENT
+END:VCALENDAR

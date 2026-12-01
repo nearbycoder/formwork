@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Hirsch;Daniel;;;CFP®\, CEPA®
+FN:Daniel Hirsch
+ORG:Calder Reeve Wealth Partners\, LLC
+TITLE:Partner\, Business Owners & Equity Compensation
+EMAIL;TYPE=INTERNET,WORK:dhirsch@calderreeve.example
+TEL;TYPE=WORK,VOICE:(312) 555-0154
+URL:https://nearbycoder.github.io/formwork/demos/compound/team/daniel-hirsch/
+END:VCARD

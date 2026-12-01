@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pip & Brine//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:domaine-des-pies-dinner@nearbycoder.github.io
+DTSTAMP:20270220T000000Z
+DTSTART:20270220T000000Z
+DTEND:20270220T033000Z
+SUMMARY:Domaine des Pies × Pip & Brine
+DESCRIPTION:The Loire winemakers behind our favourite pét-nat cross the At
+ lantic for one night of fizz\, four courses and stories from the vineyard.
+ \n\nhttps://nearbycoder.github.io/formwork/demos/mise/events/domaine-des-p
+ ies-dinner/
+LOCATION:Pip & Brine\, 61 Cannery Street\, Larkport\, ME 04112
+URL:https://nearbycoder.github.io/formwork/demos/mise/events/domaine-des-pi
+ es-dinner/
+END:VEVENT
+END:VCALENDAR

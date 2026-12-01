@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Whitfield;Jonah;;;CFP®\, EA
+FN:Jonah Whitfield
+ORG:Calder Reeve Wealth Partners\, LLC
+TITLE:Wealth Adviser
+EMAIL;TYPE=INTERNET,WORK:jwhitfield@calderreeve.example
+TEL;TYPE=WORK,VOICE:(312) 555-0156
+URL:https://nearbycoder.github.io/formwork/demos/compound/team/jonah-whitfield/
+END:VCARD

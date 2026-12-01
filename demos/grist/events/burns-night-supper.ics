@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Millrace//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:burns-night-supper@nearbycoder.github.io
+DTSTAMP:20270125T233000Z
+DTSTART:20270125T233000Z
+DTEND:20270126T030000Z
+SUMMARY:Burns Night Supper — Millrace
+DESCRIPTION:Haggis\, neeps and tatties in the Grain Loft\, with a guided t
+ asting of Millstone Rye and a piper to pipe it in. https://nearbycoder.git
+ hub.io/formwork/demos/grist/events/burns-night-supper/
+LOCATION:The Grain Loft\, Millrace Brewing & Distilling Co.\, 4 Wheelhouse
+  Lane\, Alder Ford\, VT 05099
+URL:https://nearbycoder.github.io/formwork/demos/grist/events/burns-night-
+ supper/
+END:VEVENT
+END:VCALENDAR

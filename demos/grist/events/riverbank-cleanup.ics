@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Millrace//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:riverbank-cleanup@nearbycoder.github.io
+DTSTAMP:20270417T130000Z
+DTSTART:20270417T130000Z
+DTEND:20270417T170000Z
+SUMMARY:Riverbank Clean-up & Pint — Millrace
+DESCRIPTION:Help clear the Alder River after the spring floods — gloves\, 
+ bags and a pint on us for every volunteer. https://nearbycoder.github.io/f
+ ormwork/demos/grist/events/riverbank-cleanup/
+LOCATION:Meet at the covered bridge\, Millrace Brewing & Distilling Co.\, 
+ 4 Wheelhouse Lane\, Alder Ford\, VT 05099
+URL:https://nearbycoder.github.io/formwork/demos/grist/events/riverbank-cl
+ eanup/
+END:VEVENT
+END:VCALENDAR

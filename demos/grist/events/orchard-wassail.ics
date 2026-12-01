@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Millrace//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:orchard-wassail@nearbycoder.github.io
+DTSTAMP:20270116T210000Z
+DTSTART:20270116T210000Z
+DTEND:20270117T010000Z
+SUMMARY:Orchard Wassail — Millrace
+DESCRIPTION:Toast the apple trees\, light the bonfire and sing to a good h
+ arvest at our midwinter wassail. https://nearbycoder.github.io/formwork/de
+ mos/grist/events/orchard-wassail/
+LOCATION:The Orchard & Taproom\, Millrace Brewing & Distilling Co.\, 4 Whe
+ elhouse Lane\, Alder Ford\, VT 05099
+URL:https://nearbycoder.github.io/formwork/demos/grist/events/orchard-wass
+ ail/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Millrace//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lagers-101@nearbycoder.github.io
+DTSTAMP:20270306T150000Z
+DTSTART:20270306T150000Z
+DTEND:20270306T173000Z
+SUMMARY:Homebrew Club — Lagers 101 — Millrace
+DESCRIPTION:Hattie walks through decoction mashing\, cold fermentation and
+  the patience a great lager needs. https://nearbycoder.github.io/formwork/
+ demos/grist/events/lagers-101/
+LOCATION:The Brewhouse\, Millrace Brewing & Distilling Co.\, 4 Wheelhouse 
+ Lane\, Alder Ford\, VT 05099
+URL:https://nearbycoder.github.io/formwork/demos/grist/events/lagers-101/
+END:VEVENT
+END:VCALENDAR

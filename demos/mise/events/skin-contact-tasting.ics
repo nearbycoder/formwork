@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pip & Brine//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:skin-contact-tasting@nearbycoder.github.io
+DTSTAMP:20270114T233000Z
+DTSTART:20270114T233000Z
+DTEND:20270115T013000Z
+SUMMARY:Skin Contact: an orange-wine tasting
+DESCRIPTION:Six amber wines from Georgia to Mendoza\, with snacks from the 
+ kitchen and June explaining what happens when white grapes sit on their sk
+ ins.\n\nhttps://nearbycoder.github.io/formwork/demos/mise/events/skin-cont
+ act-tasting/
+LOCATION:Pip & Brine\, 61 Cannery Street\, Larkport\, ME 04112
+URL:https://nearbycoder.github.io/formwork/demos/mise/events/skin-contact-t
+ asting/
+END:VEVENT
+END:VCALENDAR

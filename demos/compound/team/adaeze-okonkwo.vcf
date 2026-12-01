@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Okonkwo;Adaeze;;;CFA
+FN:Adaeze Okonkwo
+ORG:Calder Reeve Wealth Partners\, LLC
+TITLE:Partner & Portfolio Manager
+EMAIL;TYPE=INTERNET,WORK:aokonkwo@calderreeve.example
+TEL;TYPE=WORK,VOICE:(312) 555-0153
+URL:https://nearbycoder.github.io/formwork/demos/compound/team/adaeze-okonkwo/
+END:VCARD

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Reeve;Thomas;;;CFP®\, CPA
+FN:Thomas Reeve
+ORG:Calder Reeve Wealth Partners\, LLC
+TITLE:Founding Partner & Director of Planning
+EMAIL;TYPE=INTERNET,WORK:treeve@calderreeve.example
+TEL;TYPE=WORK,VOICE:(312) 555-0152
+URL:https://nearbycoder.github.io/formwork/demos/compound/team/thomas-reeve/
+END:VCARD

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pip & Brine//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oyster-supper@nearbycoder.github.io
+DTSTAMP:20270321T223000Z
+DTSTART:20270321T223000Z
+DTEND:20270322T013000Z
+SUMMARY:Supper Club No. 13: The Oyster Supper
+DESCRIPTION:A last hurrah for cold-water oysters before spring — raw\, ro
+ asted\, fried and in a chowder — with the farmers from Hollis Point at t
+ he table.\n\nhttps://nearbycoder.github.io/formwork/demos/mise/events/oyst
+ er-supper/
+LOCATION:Pip & Brine\, 61 Cannery Street\, Larkport\, ME 04112
+URL:https://nearbycoder.github.io/formwork/demos/mise/events/oyster-supper/
+END:VEVENT
+END:VCALENDAR

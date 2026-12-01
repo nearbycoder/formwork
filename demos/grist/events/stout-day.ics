@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Millrace//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:stout-day@nearbycoder.github.io
+DTSTAMP:20270213T170000Z
+DTSTART:20270213T170000Z
+DTEND:20270214T010000Z
+SUMMARY:Stout Day at the Mill — Millrace
+DESCRIPTION:The Tailrace vertical — three vintages of our barrel-aged impe
+ rial stout\, side by side\, plus a pop-up chocolate maker. https://nearbyc
+ oder.github.io/formwork/demos/grist/events/stout-day/
+LOCATION:The Taproom\, Millrace Brewing & Distilling Co.\, 4 Wheelhouse La
+ ne\, Alder Ford\, VT 05099
+URL:https://nearbycoder.github.io/formwork/demos/grist/events/stout-day/
+END:VEVENT
+END:VCALENDAR
