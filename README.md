@@ -4,4 +4,4 @@ This repository holds the built static output of the Formwork gallery and all tw
 
 All twelve templates and the gallery are free and open source under the MIT License in [`nearbycoder/formwork-studio`](https://github.com/nearbycoder/formwork-studio).
 
-_Built from source commit `51a97c6`._
+_Built from source commit `9c4bf29`._
